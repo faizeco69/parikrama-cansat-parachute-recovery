@@ -1,12 +1,12 @@
-# Brain Bolt 2025 — CanSat and Parachute Recovery System
+# CanSat and Parachute Recovery System
 
-CanSat CAD assembly, onboard sensor/electronics layout, and servo-driven parachute deployment design by Faiz Alam.
+**Parikrama club project** · CAD assembly, onboard sensor/electronics layout, and servo-driven parachute deployment design by Faiz Alam.
 
 ## Overview
 
-This project combines a CanSat CAD assembly with a separate parachute deployment mechanism. The assembly archive contains a modeled ESP32-based electronics stack with BNO055, BME280, PMS5003, MQ-135, LoRa, microSD, a 2S 300 mAh Turnigy battery, buzzer, and buck-converter components. A second assembly models a parachute canister/lid mechanism actuated by an MG90S servo.
+This Parikrama CanSat project combines a CanSat CAD assembly with a separate parachute deployment mechanism. The assembly archive contains a modeled ESP32-based electronics stack with BNO055, BME280, PMS5003, MQ-135, LoRa, microSD, a 2S 300 mAh Turnigy battery, buzzer, and buck-converter components. A second assembly models a parachute canister/lid mechanism actuated by an MG90S servo.
 
-The accompanying case study reviews round, cruciform, and ram-air parachutes for model-satellite payload recovery. It selects a **cruciform canopy** as a balance of stability and simplicity and recommends **ripstop nylon**. The paper gives a terminal-velocity calculation model and typical input ranges, but does not specify a final CanSat mass, canopy dimensions, deployment altitude, or measured descent result. Those design values are left open rather than inferred from the CAD archive.
+The accompanying case study, *Parachute Systems for Payload Recovery: A Case Study* (Parikrama, 2025; Faiz Alam), reviews round, cruciform, and ram-air parachutes for model-satellite payload recovery. It selects a **cruciform canopy** as a balance of stability and simplicity and recommends **ripstop nylon**. The paper gives a terminal-velocity calculation model and typical input ranges, but does not specify a final CanSat mass, canopy dimensions, deployment altitude, or measured descent result. Those project-specific values are left open rather than inferred from the CAD archive.
 
 ## System and engineering flow
 
@@ -47,6 +47,7 @@ flowchart TD
 
 | Parameter | Value / description | Source |
 |---|---|---|
+| Project affiliation | Parikrama club project | Case study and project context |
 | Main CAD assembly | SolidWorks assembly archive with shell, plates, vertical plate, electronics and sensor models | `cansat assembly.zip` contents |
 | Controller | ESP32 model | CAD archive |
 | Orientation sensor | BNO055 model | CAD archive |
@@ -59,16 +60,16 @@ flowchart TD
 | Other electronics | Buzzer and buck converter models | CAD archive |
 | Recovery actuation | MG90S servo assembly | Parachute deployment archive |
 | Recovery mechanism | Parachute cylinder and lid assembly | Parachute deployment archive |
-| Recommended canopy type | Cruciform; selected for stability with simpler passive deployment than a ram-air parafoil | Case study |
+| Recommended canopy type | Cruciform; selected for stability and simple passive recovery | Case study |
 | Recommended canopy material | Ripstop nylon; described as very high strength and excellent durability | Case study |
 | Terminal velocity model | `V = sqrt((2 × m × g) / (ρ × Cᴅ × A))` | Case study |
 | Typical terminal velocity range | 3–8 m/s (paper’s typical parameter table) | Case study |
-| System mass range | 0.05–0.5 kg (typical range in paper; not a measured project mass) | Case study |
+| System mass range | 0.05–0.5 kg (general range in paper; not a measured project mass) | Case study |
 | Gravity | 9.81 m/s² | Case study |
 | Sea-level air density | 1.225 kg/m³ | Case study |
 | Drag coefficient range | 0.75–1.5 | Case study |
 | Reference canopy area range | 0.02–0.5 m² | Case study |
-| Project-specific canopy size and test result | Not specified in supplied files | Source audit |
+| Project-specific canopy size and test result | Not specified in supplied files | Source review |
 
 The case study prints the drag coefficient as `Cₙ`; the standard drag-coefficient symbol `Cᴅ` is used in the equation above to clarify the variable's role. Values in the “typical range” rows are literature ranges from the paper, not confirmed CanSat design targets.
 
@@ -95,5 +96,4 @@ The case study prints the drag coefficient as `Cₙ`; the standard drag-coeffici
 └── README.md
 ```
 
-Both original CAD archives and the case study are retained without editing. Archive contents were reviewed to identify modeled components; archive files are tracked with Git LFS for convenient CAD asset handling.
-
+Both original CAD archives and the case study are retained without editing. Archive contents were reviewed to identify modeled components; archive files are tracked with Git LFS for CAD asset handling.
