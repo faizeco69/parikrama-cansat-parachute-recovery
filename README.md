@@ -1,12 +1,12 @@
 # CanSat and Parachute Recovery System
 
-**Parikrama club project** · CAD assembly, onboard sensor/electronics layout, and servo-driven parachute deployment design by Faiz Alam.
+**Parikramaka club project** · CAD assembly, onboard sensor/electronics layout, and servo-driven parachute deployment design by Faiz Alam.
 
 ## Overview
 
 This Parikrama CanSat project combines a CanSat CAD assembly with a separate parachute deployment mechanism. The assembly archive contains a modeled ESP32-based electronics stack with BNO055, BME280, PMS5003, MQ-135, LoRa, microSD, a 2S 300 mAh Turnigy battery, buzzer, and buck-converter components. A second assembly models a parachute canister/lid mechanism actuated by an MG90S servo.
 
-The accompanying case study, *Parachute Systems for Payload Recovery: A Case Study* (Parikrama, 2025; Faiz Alam), reviews round, cruciform, and ram-air parachutes for model-satellite payload recovery. It selects a **cruciform canopy** as a balance of stability and simplicity and recommends **ripstop nylon**. The paper gives a terminal-velocity calculation model and typical input ranges, but does not specify a final CanSat mass, canopy dimensions, deployment altitude, or measured descent result. Those project-specific values are left open rather than inferred from the CAD archive.
+The accompanying case study, *Parachute Systems for Payload Recovery: A Case Study* (Parikramaka, 2026; Faiz Alam), reviews round, cruciform, and ram-air parachutes for model-satellite payload recovery. It selects a **cruciform canopy** as a balance of stability and simplicity and recommends **ripstop nylon**. The paper gives a terminal-velocity calculation model and typical input ranges, but does not specify a final CanSat mass, canopy dimensions, deployment altitude, or measured descent result. Those project-specific values are left open rather than inferred from the CAD archive.
 
 ## System and engineering flow
 
@@ -47,7 +47,7 @@ flowchart TD
 
 | Parameter | Value / description | Source |
 |---|---|---|
-| Project affiliation | Parikrama club project | Case study and project context |
+| Project affiliation | Parikramaka club project | Case study and project context |
 | Main CAD assembly | SolidWorks assembly archive with shell, plates, vertical plate, electronics and sensor models | `cansat assembly.zip` contents |
 | Controller | ESP32 model | CAD archive |
 | Orientation sensor | BNO055 model | CAD archive |
@@ -97,3 +97,4 @@ The case study prints the drag coefficient as `Cₙ`; the standard drag-coeffici
 ```
 
 Both original CAD archives and the case study are retained without editing. Archive contents were reviewed to identify modeled components; archive files are tracked with Git LFS for CAD asset handling.
+
